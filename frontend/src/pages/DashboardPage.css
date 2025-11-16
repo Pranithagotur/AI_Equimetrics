@@ -1,0 +1,78 @@
+.dashboard-wrapper {
+  padding: 40px;
+  text-align: center;
+  background: #f5f8ff;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #1a1a1a;
+}
+
+.subtitle {
+  margin-top: 8px;
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+/* Grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+/* Card Style */
+.card {
+  background: white;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e5e9f5;
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.08);
+}
+
+/* Icons */
+.icon img {
+  width: 48px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #444;
+  font-size: 15px;
+  margin-bottom: 14px;
+  line-height: 1.4;
+}
+
+/* Button */
+.btn {
+  background: #2a66ff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #034cf3;
+}

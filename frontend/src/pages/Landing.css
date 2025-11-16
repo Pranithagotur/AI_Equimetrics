@@ -1,0 +1,120 @@
+/* Ensure full-page layout */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #f5f8ff;
+  font-family: "Inter", sans-serif;
+}
+
+.main-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 30px 80px;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-img {
+  width: 40px;
+}
+
+.logo span {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.nav-links a {
+  margin-left: 30px;
+  font-size: 16px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: 1;
+}
+
+.hero-left {
+  max-width: 45%;
+}
+
+.hero-left h1 {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #1a1a1a;
+}
+
+.hero-left p {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #555;
+}
+
+.buttons {
+  margin-top: 32px;
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 14px 26px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s ease-in-out;
+}
+
+.primary {
+  background: #2a66ff;
+  color: white;
+}
+
+.primary:hover {
+  background: #034cf3;
+}
+
+.secondary {
+  background: white;
+  border: 2px solid #d0d7eb;
+  color: #2a66ff;
+}
+
+.secondary:hover {
+  background: #eff3ff;
+}
+
+/* HERO IMAGE */
+.hero-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+}
+
+.hero-img {
+  width: 480px;
+  height: auto;
+  opacity: 0.95;
+}
